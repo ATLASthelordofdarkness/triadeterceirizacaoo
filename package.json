@@ -1,0 +1,13 @@
+{
+  "name": "triadeterceirizacaoo",
+  "version": "1.0.0",
+  "description": "Tríade Terceirização - Soluções em Terceirização e Gestão Operacional",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
